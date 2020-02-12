@@ -16,5 +16,5 @@ We'll use the keywords: 'name', 'lat', 'lng', 'distance'
 The initial query will be for lat:59.331668, long:18.060226, which is T-Centralen in the Stockholm city centre. 
 One also specify a range. In the initial query this will be set to approx 5km to encompass all bars within the city centre. 
 The response will be saved in a dataframe and parsed so that each venue will be a node.
-Then a search query will be done for each venue to see which other venues are within the "walking distance" range of about 500m. These will be the edges for our graph and saved in a new dataframe with nodes and edges.
+Then a search query(with input of the 'lat' and 'lng' keywords) will be done for each venue to see which other venues are within the "walking distance" range of about 500m (the 'distance' keyword). These will be the edges for our graph and saved in a new dataframe with nodes and edges.
 

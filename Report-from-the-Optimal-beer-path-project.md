@@ -30,18 +30,20 @@ Using the Foursquare API and doing something interesting and new and not creatin
 
 Starting with searching for all the bars and nightclubs, I found out that Foursquare returned a maximum of 50 responses. From that I concluded that there would not be a very good map. But later when I created the list of bars in close proximity, I got more responses. 
 I used the iterrow() method, instead of the faster but more intricate asyncio library. It took about 1 minute to iterate through the bars and get all neighbours, which was OK. 
+![](https://github.com/PetterWe/Coursera_Capstone/blob/master/Folium_bars_of_Stockholm.PNG)
 
 Using the NetworkX library I created a graph out of the DataFrame with bars and used the inbuilt draw() method (which in turn use Matplotlib) to visualize the graph. It turned out that with the conditions there were several sub graphs.
 I used only the biggest sub graph for the bar tour/Eulerian walk.
 I used the Eulerize function to create a graph in which one can do a Eulerian walk (i.e. visit each node once and only once). The Eulerize function in NetworkX adds nodes so that it is possible to do a Eulerian walk. In this case that would correspond to duplicating some bars (i.e. visiting them more than once). 
 But the doing the Eulerian walk with the Eulerian_circuit() function I got the ordered list of bars in order to create the Eulerian walk.
-
+![](https://github.com/PetterWe/Coursera_Capstone/blob/master/nx_graph_subgraphs.PNG)
 Using Folium is quite cumbersome and the documentation is very sparse when comparing with NetworkX and pandas/numpy/etc.
 I used only the CircleMarker and the PolyLine functions, but it is hard to make sure the data is right and often times there is no error message but no map is displayed. In the future I might consider using something else.
 But feeding the ordered list of bars from the Eulerian circuit with some tweaking into Folium I got the map I wanted.
 
 ## **Results**
 I got the map I wanted, but with more time I might have tried to make it more user friendly.
+![](https://github.com/PetterWe/Coursera_Capstone/blob/master/Folium_Eulerian_walk_of_bars.PNG)
 
 ## **Discussion**
 The map included a lot more results than I first thought since I got more responses when iterating through the bars.

@@ -1,4 +1,4 @@
-## # **Summary**
+## **Summary**
 The project was valuable in that it gave me the freedom to solve the problem I chose, in the way I chose. 
 It was also interesting to work a bit more with Folium which was quite heavy going, whereas NetworkX was very simple to use.
 Overall most time was spent with data cleaning, and the part I initially though would be most challenging, working with the toplogy, proved simple since the NetworkX libarary was very simple to use.
@@ -25,7 +25,8 @@ The response will be saved in a dataframe and parsed so that each venue will be 
 Then a search query(with input of the 'lat' and 'lng' keywords) will be done for each venue to see which other venues are within the "walking distance" range of about 500m (the 'distance' keyword). These will be the edges for our graph and saved in a new dataframe with nodes and edges.
 
 ## **Methodology**
-
+At the onset of the project a few prerequisites were given, one being that one should use the Foursquare API.
+Using the Foursquare API and doing something interesting and new and not creating a very big project, I concluded that I'd solve the enigma of doing a Eulerian walk across all bars in Stockholm.
 
 ## **Results**
 

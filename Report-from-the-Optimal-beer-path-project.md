@@ -55,3 +55,4 @@ Foursquare did not return all bars (and some bars that are not there) in Stockho
 
 It was not possible to do a Eulerian walk through the bars returned by Foursquare.
  
+The Eulerian walk was done by adding extra nodes, but I got a list and it is displayed on a map. With more time this could be done for other cities. And I think if I were to do it again, I'd start with iterating over the bars, since that seemed to give the best result.
